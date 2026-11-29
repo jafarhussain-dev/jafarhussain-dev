@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Jafar Hussain 👋
 
-<!--
-**jafarhussain-dev/jafarhussain-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Software Engineering student passionate about programming, problem-solving, and building real-world projects.
+
+### 🚀 Currently Learning
+- C++ Programming
+- HTML & CSS
+- Git & GitHub
+
+### 🎯 My Goals
+- Strengthen my programming fundamentals.
+- Improve my problem-solving skills.
+- Build practical software projects.
+- Grow as a professional software engineer.
+
+### 💡 My Interests
+- Software Development
+- Web Development
+- Technology & Innovation
+- Artificial Intelligence
+
+### 📫 Connect With Me
+- GitHub: [@jafarhussain-dev](https://github.com/jafarhussain-dev)
+
+---
+
+*Learning every day. Building step by step.* 🚀
