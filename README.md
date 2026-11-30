@@ -1,4 +1,7 @@
-
+<p align="center">
+  <img src="profile.jpg.jpeg" width="180" 
+  style="border-radius: 50%;">
+</p>
 <div align="center">
 
 # 👋 Hi, I'm Jafar Hussain
