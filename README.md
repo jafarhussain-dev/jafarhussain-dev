@@ -1,6 +1,9 @@
 <p align="center">
-  <img src="profile.jpg.jpeg" width="180" 
-  style="border-radius: 50%;">
+  <img src="images/profile-banner.svg" width="100%" alt="Jafar Hussain Technology Banner">
+</p>
+
+<p align="center">
+  <img src="profile.jpg.jpeg" width="180" alt="Jafar Hussain">
 </p>
 <div align="center">
 
