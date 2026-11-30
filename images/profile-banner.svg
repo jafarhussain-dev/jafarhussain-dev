@@ -1,0 +1,30 @@
+
+<svg width="1000" height="300" viewBox="0 0 1000 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07152e"/>
+      <stop offset="100%" stop-color="#123c70"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="300" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#38bdf8" opacity=".22">
+    <path d="M0 65 H1000 M0 235 H1000 M100 0 V300 M900 0 V300"/>
+    <circle cx="830" cy="145" r="110"/>
+    <circle cx="830" cy="145" r="75"/>
+    <path d="M730 145 H930 M830 45 V245"/>
+  </g>
+  <g fill="none" stroke="url(#blue)" stroke-width="3" opacity=".8">
+    <path d="M690 95 L750 145 L690 195"/>
+    <path d="M970 95 L910 145 L970 195"/>
+    <path d="M805 205 L855 85"/>
+  </g>
+  <text x="65" y="115" fill="#60a5fa" font-size="19" font-family="Arial" letter-spacing="4">SOFTWARE ENGINEERING STUDENT</text>
+  <text x="65" y="175" fill="#ffffff" font-size="49" font-weight="bold" font-family="Arial">JAFAR HUSSAIN</text>
+  <rect x="65" y="200" width="350" height="4" rx="2" fill="url(#blue)"/>
+  <text x="65" y="240" fill="#bfdbfe" font-size="21" font-family="Arial">Aspiring Software Developer</text>
+  <text x="65" y="270" fill="#93c5fd" font-size="14" font-family="Arial">C++  |  HTML  |  CSS  |  PROBLEM SOLVING</text>
+</svg>
