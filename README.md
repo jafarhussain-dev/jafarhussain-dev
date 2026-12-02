@@ -1,7 +1,8 @@
 <p align="center">
-  <img src="images/profile-banner.svg" width="100%" alt="Jafar Hussain Technology Banner">
+  <img src="a_polished_professional_tech_themed_github_banner.png"
+       width="100%"
+       alt="Jafar Hussain GitHub Banner">
 </p>
-
 <p align="center">
   <img src="profile.jpg.jpeg" width="180" alt="Jafar Hussain">
 </p>
