@@ -3,9 +3,6 @@
        width="100%"
        alt="Jafar Hussain GitHub Banner">
 </p>
-<p align="center">
-  <img src="profile.jpg.jpeg" width="180" alt="Jafar Hussain">
-</p>
 <div align="center">
 
 # 👋 Hi, I'm Jafar Hussain
